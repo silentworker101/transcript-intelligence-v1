@@ -1,0 +1,37 @@
+[
+  {
+    "weekStart": "2026-03-09",
+    "topic": "outage_reliability",
+    "supportCallCount": 6,
+    "supportMeetingIds": [
+      "01KQEDB92E33CF9945A7F71B",
+      "01KQ7BF0D56037FF89DC89B6",
+      "01KQ2D93184912F0147315E7",
+      "01KQ94C2B8B9B4668F3D3491",
+      "01KQ325BDEDEE927D2970775",
+      "01KQ88B8EAEAA819C26CCBE7"
+    ],
+    "internalCallsOnSameTopic": 4,
+    "internalMeetingIds": [
+      "01KQ38C4101D6774F2F02331",
+      "01KQ46A9DE0AECB006D897A0",
+      "01KQ2331EFD78BF3B1CAB747",
+      "01KQE110900B8A65D80AE694"
+    ],
+    "covered": true,
+    "exampleSupportTitle": "URGENT: Cobalt Software - Aegis Detect Dashboard Down"
+  },
+  {
+    "weekStart": "2026-03-02",
+    "topic": "integration_connectivity",
+    "supportCallCount": 2,
+    "supportMeetingIds": [
+      "01KQ3C837D7EF689408DCF95",
+      "01KQ5F364545B542671FF9CE"
+    ],
+    "internalCallsOnSameTopic": 0,
+    "internalMeetingIds": [],
+    "covered": false,
+    "exampleSupportTitle": "Support Case #2638 - Pineridge Systems CloudPrime S3 Backup Connector"
+  }
+]

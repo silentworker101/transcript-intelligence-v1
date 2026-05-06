@@ -1,0 +1,23 @@
+# Python
+__pycache__
+*.pyc
+.venv
+.python-version
+.env
+
+# Node / Vercel
+web/node_modules
+web/.next
+web/out
+web/.vercel
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+*.log
+
+# Pipeline artifacts (we DO keep web/public/data so the dashboard is reproducible
+# without re-running the pipeline; the file lives in web/public/data and is
+# explicitly NOT ignored above).

@@ -1,0 +1,692 @@
+[
+  {
+    "meetingId": "01KQ2D93184912F0147315E7",
+    "title": "URGENT: Blackridge Investments - Complete Loss of Threat Visibility",
+    "callType": "support",
+    "customerName": "Blackridgeinvest",
+    "internalAvg": 0.0,
+    "customerAvg": -1.0,
+    "divergence": 1.0,
+    "sentimentScore": 1.6
+  },
+  {
+    "meetingId": "01KQ1A6B7E81B06F4A13B60D",
+    "title": "Support Case #6977 - Brightpath Commerce Slow Backup Performance",
+    "callType": "support",
+    "customerName": "Brightpathcommerce",
+    "internalAvg": 0.2222222222222222,
+    "customerAvg": -0.7647058823529411,
+    "divergence": 0.9869281045751633,
+    "sentimentScore": 2.8
+  },
+  {
+    "meetingId": "01KQ2217B066855A3B7814CB",
+    "title": "Aegis / Meridian Capital - Service Reliability Discussion",
+    "callType": "external",
+    "customerName": "Meridiancapital",
+    "internalAvg": 0.2692307692307692,
+    "customerAvg": -0.6818181818181818,
+    "divergence": 0.951048951048951,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ94C2B8B9B4668F3D3491",
+    "title": "Support Case #6573 - Ridgeline Logistics Detect Data Gaps",
+    "callType": "support",
+    "customerName": "Ridgelinelogistics",
+    "internalAvg": -0.041666666666666664,
+    "customerAvg": -0.9444444444444444,
+    "divergence": 0.9027777777777778,
+    "sentimentScore": 2.1
+  },
+  {
+    "meetingId": "01KQ1DCC80852AE384C898C9",
+    "title": "Aegis / Quantum Edge - Renewal Concerns",
+    "callType": "external",
+    "customerName": "Quantumedge",
+    "internalAvg": 0.3157894736842105,
+    "customerAvg": -0.56,
+    "divergence": 0.8757894736842106,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ351E141926AB7CAB668D",
+    "title": "Aegis / Northstar Pharma - Urgent: Detect Outage Impact",
+    "callType": "external",
+    "customerName": "Northstarpharma",
+    "internalAvg": 0.125,
+    "customerAvg": -0.75,
+    "divergence": 0.875,
+    "sentimentScore": 2.1
+  },
+  {
+    "meetingId": "01KQEDB92E33CF9945A7F71B",
+    "title": "URGENT: Cobalt Software - Aegis Detect Dashboard Down",
+    "callType": "support",
+    "customerName": "Cobaltsoftware",
+    "internalAvg": -0.15789473684210525,
+    "customerAvg": -0.9444444444444444,
+    "divergence": 0.7865497076023391,
+    "sentimentScore": 1.8
+  },
+  {
+    "meetingId": "01KQ5EC1665DCFD7A6B62A59",
+    "title": "Support Case #8749 - Coastal Living Co SAML Certificate Rotation Bug",
+    "callType": "support",
+    "customerName": "Coastalliving",
+    "internalAvg": 0.0,
+    "customerAvg": -0.7647058823529411,
+    "divergence": 0.7647058823529411,
+    "sentimentScore": 2.2
+  },
+  {
+    "meetingId": "01KQC166F678CBA584AAFF8B",
+    "title": "Support Case #7615 - Crestline Wealth Group Policy Sync Delay",
+    "callType": "support",
+    "customerName": "Crestlinewealth",
+    "internalAvg": 0.15,
+    "customerAvg": -0.5789473684210527,
+    "divergence": 0.7289473684210527,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ7BF0D56037FF89DC89B6",
+    "title": "Support Case #3266 - Trailhead Marketplace Detect Alerts Not Firing",
+    "callType": "support",
+    "customerName": "Trailheadmkt",
+    "internalAvg": -0.3157894736842105,
+    "customerAvg": -1.0,
+    "divergence": 0.6842105263157895,
+    "sentimentScore": 1.4
+  },
+  {
+    "meetingId": "01KQ56AA6B60801ABC01AB1C",
+    "title": "Support Case #8179 - Clearwater Medical Overage Charges Dispute",
+    "callType": "support",
+    "customerName": "Clearwatermed",
+    "internalAvg": -0.17391304347826086,
+    "customerAvg": -0.8235294117647058,
+    "divergence": 0.649616368286445,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ9772B2348F500FB09D1E",
+    "title": "Support Case #3677 - Coastal Living Co MFA Token Failures",
+    "callType": "support",
+    "customerName": "Coastalliving",
+    "internalAvg": 0.0,
+    "customerAvg": -0.6190476190476191,
+    "divergence": 0.6190476190476191,
+    "sentimentScore": 2.2
+  },
+  {
+    "meetingId": "01KQ7FA71CF70FAFEE4B6251",
+    "title": "Aegis / Nova Retail Group - Renewal Discussion",
+    "callType": "external",
+    "customerName": "Novaretail",
+    "internalAvg": 0.1,
+    "customerAvg": -0.5,
+    "divergence": 0.6,
+    "sentimentScore": 2.6
+  },
+  {
+    "meetingId": "01KQ56D878454E5783DC6D94",
+    "title": "Support Case #3536 - Stratos Cloud LogVault Integration Timeout",
+    "callType": "support",
+    "customerName": "Stratoscloud",
+    "internalAvg": 0.043478260869565216,
+    "customerAvg": -0.5555555555555556,
+    "divergence": 0.5990338164251208,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ6CAA850EAFDC48B52846",
+    "title": "Aegis / Ironworks Corp - Vendor Comparison Discussion",
+    "callType": "external",
+    "customerName": "Ironworkscorp",
+    "internalAvg": 0.1111111111111111,
+    "customerAvg": -0.4782608695652174,
+    "divergence": 0.5893719806763285,
+    "sentimentScore": 2.6
+  },
+  {
+    "meetingId": "01KQADC32D89E2B76B698E84",
+    "title": "Support Case #6635 - Nova Retail Group SSO Login Failures",
+    "callType": "support",
+    "customerName": "Novaretail",
+    "internalAvg": -0.10526315789473684,
+    "customerAvg": -0.6818181818181818,
+    "divergence": 0.5765550239234449,
+    "sentimentScore": 2.3
+  },
+  {
+    "meetingId": "01KQEDE682B4A8D67C657CF1",
+    "title": "Support Case #3103 - Silverline Brands Detect False Positives After Patch",
+    "callType": "support",
+    "customerName": "Silverlinebrands",
+    "internalAvg": 0.0,
+    "customerAvg": -0.5238095238095238,
+    "divergence": 0.5238095238095238,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ45F6F7349D0A620571F1",
+    "title": "Aegis / Brightpath Commerce - Competitive Evaluation",
+    "callType": "external",
+    "customerName": "Brightpathcommerce",
+    "internalAvg": 0.21052631578947367,
+    "customerAvg": -0.2777777777777778,
+    "divergence": 0.48830409356725146,
+    "sentimentScore": 2.6
+  },
+  {
+    "meetingId": "01KQ88B8EAEAA819C26CCBE7",
+    "title": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "callType": "support",
+    "customerName": "Northstarpharma",
+    "internalAvg": -0.3888888888888889,
+    "customerAvg": -0.8695652173913043,
+    "divergence": 0.48067632850241543,
+    "sentimentScore": 2.1
+  },
+  {
+    "meetingId": "01KQDD5172176D02DB51360A",
+    "title": "Support Case #3286 - Vanta Health Systems API Integration Error",
+    "callType": "support",
+    "customerName": "Vantahealth",
+    "internalAvg": -0.1,
+    "customerAvg": -0.5789473684210527,
+    "divergence": 0.4789473684210527,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ51DC4345D9DAE005678C",
+    "title": "Aegis / Redwood Clinical - Product Feedback Session",
+    "callType": "external",
+    "customerName": "Redwoodclinical",
+    "internalAvg": 0.30434782608695654,
+    "customerAvg": -0.16666666666666666,
+    "divergence": 0.47101449275362317,
+    "sentimentScore": 3.2
+  },
+  {
+    "meetingId": "01KQBBF753B44DE677670E6D",
+    "title": "Support Case #6147 - Summit Trust Detect Alert Delays",
+    "callType": "support",
+    "customerName": "Summittrust",
+    "internalAvg": 0.0,
+    "customerAvg": -0.45454545454545453,
+    "divergence": 0.45454545454545453,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ5A966832A146DA4B7D41",
+    "title": "Aegis / Summit Trust - Platform Concerns Discussion",
+    "callType": "external",
+    "customerName": "Summittrust",
+    "internalAvg": -0.08333333333333333,
+    "customerAvg": -0.5217391304347826,
+    "divergence": 0.4384057971014493,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ325BDEDEE927D2970775",
+    "title": "Support Case #5889 - Ridgeline Logistics Detect Latency Issues",
+    "callType": "support",
+    "customerName": "Ridgelinelogistics",
+    "internalAvg": -0.125,
+    "customerAvg": -0.5625,
+    "divergence": 0.4375,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ0F8AFF3DA34FD4580008",
+    "title": "Aegis / Cobalt Software - Q2 Planning",
+    "callType": "external",
+    "customerName": "Cobaltsoftware",
+    "internalAvg": 0.2857142857142857,
+    "customerAvg": -0.14285714285714285,
+    "divergence": 0.42857142857142855,
+    "sentimentScore": 3.4
+  },
+  {
+    "meetingId": "01KQA7DFCE1285F52192B34B",
+    "title": "Support Case #9856 - Silverline Brands Backup Window Exceeded",
+    "callType": "support",
+    "customerName": "Silverlinebrands",
+    "internalAvg": -0.23809523809523808,
+    "customerAvg": -0.65,
+    "divergence": 0.41190476190476194,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQBB7C4D4789DB2F3DA9C2",
+    "title": "Support Case #1750 - Vanta Health Systems SIEM Connector Issue",
+    "callType": "support",
+    "customerName": "Vantahealth",
+    "internalAvg": -0.16666666666666666,
+    "customerAvg": -0.5714285714285714,
+    "divergence": 0.40476190476190477,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ4529010F423FD9DB40BD",
+    "title": "Win/Loss Analysis - Q1",
+    "callType": "internal",
+    "customerName": null,
+    "internalAvg": -0.4,
+    "customerAvg": -0.8,
+    "divergence": 0.4,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQAFB8DBF6E1E2FDEF0B75",
+    "title": "Aegis / Maplewood Goods - SOC 2 Prep Review",
+    "callType": "external",
+    "customerName": "Maplewoodgoods",
+    "internalAvg": 0.9523809523809523,
+    "customerAvg": 0.5625,
+    "divergence": 0.38988095238095233,
+    "sentimentScore": 4.8
+  },
+  {
+    "meetingId": "01KQA1AFDC1306A000B0C7D9",
+    "title": "Aegis / Vanta Health Systems - Backup Strategy Workshop",
+    "callType": "external",
+    "customerName": "Vantahealth",
+    "internalAvg": 0.7666666666666667,
+    "customerAvg": 0.4,
+    "divergence": 0.3666666666666667,
+    "sentimentScore": 4.7
+  },
+  {
+    "meetingId": "01KQ3BD8DEEBC7FECD107F0F",
+    "title": "Aegis / Blackridge Investments - HIPAA Compliance Review",
+    "callType": "external",
+    "customerName": "Blackridgeinvest",
+    "internalAvg": 0.8181818181818182,
+    "customerAvg": 0.5416666666666666,
+    "divergence": 0.2765151515151516,
+    "sentimentScore": 4.7
+  },
+  {
+    "meetingId": "01KQC1267BEB344076DD7656",
+    "title": "Aegis / Ironclad Financial - Account Recovery Check-in",
+    "callType": "external",
+    "customerName": "Ironcladfinancial",
+    "internalAvg": 0.3076923076923077,
+    "customerAvg": 0.034482758620689655,
+    "divergence": 0.27320954907161804,
+    "sentimentScore": 2.8
+  },
+  {
+    "meetingId": "01KQ6A5CEAAFFBE3B0099E75",
+    "title": "Support Case #6539 - Steelpoint Manufacturing LDAP Sync Failures",
+    "callType": "support",
+    "customerName": "Steelpointmfg",
+    "internalAvg": -0.09090909090909091,
+    "customerAvg": -0.36363636363636365,
+    "divergence": 0.2727272727272727,
+    "sentimentScore": 2.4
+  },
+  {
+    "meetingId": "01KQ8C5A044F54EE1774D53C",
+    "title": "Aegis / Helix Data - Post-Incident Review",
+    "callType": "external",
+    "customerName": "Helixdata",
+    "internalAvg": -0.13333333333333333,
+    "customerAvg": -0.4,
+    "divergence": 0.2666666666666667,
+    "sentimentScore": 2.3
+  },
+  {
+    "meetingId": "01KQ45C76AF3AEA6B3EA6697",
+    "title": "Aegis / Steelpoint Manufacturing - Contract Review",
+    "callType": "external",
+    "customerName": "Steelpointmfg",
+    "internalAvg": 0.08695652173913043,
+    "customerAvg": -0.17647058823529413,
+    "divergence": 0.26342710997442453,
+    "sentimentScore": 2.8
+  },
+  {
+    "meetingId": "01KQCA6EA8B603EBB6C9FE34",
+    "title": "Aegis / Ridgeline Logistics - Identity Roadmap Discussion",
+    "callType": "external",
+    "customerName": "Ridgelinelogistics",
+    "internalAvg": 0.09090909090909091,
+    "customerAvg": -0.13636363636363635,
+    "divergence": 0.22727272727272727,
+    "sentimentScore": 3.4
+  },
+  {
+    "meetingId": "01KQC3A2EBC501837E973B16",
+    "title": "Aegis / Frostbyte AI - Identity Module Setup",
+    "callType": "external",
+    "customerName": "Frostbyte",
+    "internalAvg": 0.6842105263157895,
+    "customerAvg": 0.4782608695652174,
+    "divergence": 0.20594965675057209,
+    "sentimentScore": 4.8
+  },
+  {
+    "meetingId": "01KQ5D47170D4828E89EDE37",
+    "title": "Support Case #7537 - Forge Industries Detect Recovery Confirmation",
+    "callType": "support",
+    "customerName": "Forgeindustries",
+    "internalAvg": 0.14285714285714285,
+    "customerAvg": -0.047619047619047616,
+    "divergence": 0.19047619047619047,
+    "sentimentScore": 3.4
+  },
+  {
+    "meetingId": "01KQ8D9A06510DD623EFB1A6",
+    "title": "Aegis / Pinnacle Insurance - Detect Roadmap Review",
+    "callType": "external",
+    "customerName": "Pinnacleins",
+    "internalAvg": 0.13513513513513514,
+    "customerAvg": -0.05405405405405406,
+    "divergence": 0.1891891891891892,
+    "sentimentScore": 3.6
+  },
+  {
+    "meetingId": "01KQB95605C6F873C6036285",
+    "title": "Aegis / Forge Industries - PCI DSS Compliance Review",
+    "callType": "external",
+    "customerName": "Forgeindustries",
+    "internalAvg": 0.7727272727272727,
+    "customerAvg": 0.6,
+    "divergence": 0.17272727272727273,
+    "sentimentScore": 4.1
+  },
+  {
+    "meetingId": "01KQFFC0F889AE8CFEE7A00D",
+    "title": "Aegis / Blackridge Investments - Renewal Discussion",
+    "callType": "external",
+    "customerName": "Blackridgeinvest",
+    "internalAvg": 0.8888888888888888,
+    "customerAvg": 0.72,
+    "divergence": 0.16888888888888887,
+    "sentimentScore": 4.7
+  },
+  {
+    "meetingId": "01KQ2B4878EC7B3EE5547007",
+    "title": "Aegis / Stratos Cloud - Audit Preparation",
+    "callType": "external",
+    "customerName": "Stratoscloud",
+    "internalAvg": 0.8,
+    "customerAvg": 0.631578947368421,
+    "divergence": 0.16842105263157903,
+    "sentimentScore": 4.7
+  },
+  {
+    "meetingId": "01KQ65D43540846FA994B6C4",
+    "title": "Aegis / Frostbyte AI - Product Feedback",
+    "callType": "external",
+    "customerName": "Frostbyte",
+    "internalAvg": 0.2608695652173913,
+    "customerAvg": 0.1111111111111111,
+    "divergence": 0.1497584541062802,
+    "sentimentScore": 3.7
+  },
+  {
+    "meetingId": "01KQ56786DD1E8A1BF174FDD",
+    "title": "Support Case #1993 - Forge Industries Comply v2 Early Access Question",
+    "callType": "support",
+    "customerName": "Forgeindustries",
+    "internalAvg": 0.8636363636363636,
+    "customerAvg": 0.7142857142857143,
+    "divergence": 0.14935064935064934,
+    "sentimentScore": 4.8
+  },
+  {
+    "meetingId": "01KQAEA50436D047BC39CFC7",
+    "title": "Aegis / Crestline Wealth - Account Review",
+    "callType": "external",
+    "customerName": "Crestlinewealth",
+    "internalAvg": 0.08,
+    "customerAvg": -0.038461538461538464,
+    "divergence": 0.11846153846153847,
+    "sentimentScore": 3.8
+  },
+  {
+    "meetingId": "01KQ9BB82FD97C9607D57E90",
+    "title": "Aegis / Coastal Living Co - Onboarding Kickoff",
+    "callType": "external",
+    "customerName": "Coastalliving",
+    "internalAvg": 0.6,
+    "customerAvg": 0.5,
+    "divergence": 0.09999999999999998,
+    "sentimentScore": 4.9
+  },
+  {
+    "meetingId": "01KQ5AFAE8264DDC0ED2AE7F",
+    "title": "Aegis / Crestline Wealth - Identity Module Deployment",
+    "callType": "external",
+    "customerName": "Crestlinewealth",
+    "internalAvg": 0.76,
+    "customerAvg": 0.6666666666666666,
+    "divergence": 0.09333333333333338,
+    "sentimentScore": 4.8
+  },
+  {
+    "meetingId": "01KQ1DC6CA536DE1B31ED8F5",
+    "title": "Aegis / Atlas Precision - Contract Discussion",
+    "callType": "external",
+    "customerName": "Atlasprecision",
+    "internalAvg": 0.08333333333333333,
+    "customerAvg": 0.0,
+    "divergence": 0.08333333333333333,
+    "sentimentScore": 3.7
+  },
+  {
+    "meetingId": "01KQ4D71CDFB1045A2458216",
+    "title": "Aegis / Bridgeport Health - Renewal Finalization",
+    "callType": "external",
+    "customerName": "Bridgeporthealth",
+    "internalAvg": 0.6842105263157895,
+    "customerAvg": 0.6451612903225806,
+    "divergence": 0.039049235993208864,
+    "sentimentScore": 4.1
+  },
+  {
+    "meetingId": "01KQD199788883B6F18C81E8",
+    "title": "Aegis / Atlas Precision - Annual Review & Renewal",
+    "callType": "external",
+    "customerName": "Atlasprecision",
+    "internalAvg": 0.6956521739130435,
+    "customerAvg": 0.6666666666666666,
+    "divergence": 0.02898550724637683,
+    "sentimentScore": 4.3
+  },
+  {
+    "meetingId": "01KQ41FB5CCFD9EA583FB020",
+    "title": "Aegis / Harborview Banking - Threat Detection Tuning",
+    "callType": "external",
+    "customerName": "Harborviewbank",
+    "internalAvg": 0.0,
+    "customerAvg": -0.015625,
+    "divergence": 0.015625,
+    "sentimentScore": 3.9
+  },
+  {
+    "meetingId": "01KQD4D9DEBA2D55AC2AA9F5",
+    "title": "Aegis / Keystone Health - Renewal Planning",
+    "callType": "external",
+    "customerName": "Keystonehealth",
+    "internalAvg": 0.7272727272727273,
+    "customerAvg": 0.7142857142857143,
+    "divergence": 0.012987012987012991,
+    "sentimentScore": 4.4
+  },
+  {
+    "meetingId": "01KQ25D8AED944B5D2A9FF60",
+    "title": "Support Case #1514 - Meridian Capital Granular Restore Request",
+    "callType": "support",
+    "customerName": "Meridiancapital",
+    "internalAvg": 0.0,
+    "customerAvg": 0.0,
+    "divergence": 0.0,
+    "sentimentScore": 3.4
+  },
+  {
+    "meetingId": "01KQ9A6BE09D73A9BB5798C7",
+    "title": "Support Case #3615 - Nimbus Platform Custom Report Request",
+    "callType": "support",
+    "customerName": "Nimbusplatform",
+    "internalAvg": 0.05555555555555555,
+    "customerAvg": 0.05555555555555555,
+    "divergence": 0.0,
+    "sentimentScore": 3.5
+  },
+  {
+    "meetingId": "01KQ3D8C1EF16C042F31FAFD",
+    "title": "Aegis / Trailhead Marketplace - Renewal Confirmation",
+    "callType": "external",
+    "customerName": "Trailheadmkt",
+    "internalAvg": 0.6923076923076923,
+    "customerAvg": 0.6956521739130435,
+    "divergence": -0.0033444816053511683,
+    "sentimentScore": 4.5
+  },
+  {
+    "meetingId": "01KQ85D10E82A26A8F754FB8",
+    "title": "Aegis / Bridgeport Health - Compliance Review",
+    "callType": "external",
+    "customerName": "Bridgeporthealth",
+    "internalAvg": 0.5333333333333333,
+    "customerAvg": 0.5384615384615384,
+    "divergence": -0.00512820512820511,
+    "sentimentScore": 4.1
+  },
+  {
+    "meetingId": "01KQ410FB7E434BA3F99EE7D",
+    "title": "Aegis / Axiom Labs - Multi-Year Renewal",
+    "callType": "external",
+    "customerName": "Axiomlabs",
+    "internalAvg": 0.7619047619047619,
+    "customerAvg": 0.7692307692307693,
+    "divergence": -0.007326007326007411,
+    "sentimentScore": 4.2
+  },
+  {
+    "meetingId": "01KQB632F1ADC378C42F2C03",
+    "title": "Support Case #7570 - Silverline Brands Comply v2 License Upgrade",
+    "callType": "support",
+    "customerName": "Silverlinebrands",
+    "internalAvg": 0.05555555555555555,
+    "customerAvg": 0.09090909090909091,
+    "divergence": -0.03535353535353536,
+    "sentimentScore": 3.9
+  },
+  {
+    "meetingId": "01KQ0C1280EDA4E70AAD7C35",
+    "title": "Support Case #9279 - Summit Trust Billing Inquiry",
+    "callType": "support",
+    "customerName": "Summittrust",
+    "internalAvg": 0.0,
+    "customerAvg": 0.05263157894736842,
+    "divergence": -0.05263157894736842,
+    "sentimentScore": 3.8
+  },
+  {
+    "meetingId": "01KQ773D68723289E4A98889",
+    "title": "Support Case #7572 - Brightpath Commerce Invoice Discrepancy",
+    "callType": "support",
+    "customerName": "Brightpathcommerce",
+    "internalAvg": 0.0,
+    "customerAvg": 0.058823529411764705,
+    "divergence": -0.058823529411764705,
+    "sentimentScore": 3.7
+  },
+  {
+    "meetingId": "01KQA0F0BE68E74D66EB4171",
+    "title": "Competitive Response Strategy",
+    "callType": "internal",
+    "customerName": null,
+    "internalAvg": 0.02857142857142857,
+    "customerAvg": 0.1111111111111111,
+    "divergence": -0.08253968253968254,
+    "sentimentScore": 3.6
+  },
+  {
+    "meetingId": "01KQ0DFE299AC7A74E8022CA",
+    "title": "Aegis / Redwood Clinical - ISO 27001 Preparation",
+    "callType": "external",
+    "customerName": "Redwoodclinical",
+    "internalAvg": 0.625,
+    "customerAvg": 0.7096774193548387,
+    "divergence": -0.08467741935483875,
+    "sentimentScore": 4.8
+  },
+  {
+    "meetingId": "01KQ5F364545B542671FF9CE",
+    "title": "Support Case #3546 - Meridian Capital SCIM Provisioning Request",
+    "callType": "support",
+    "customerName": "Meridiancapital",
+    "internalAvg": 0.0,
+    "customerAvg": 0.09090909090909091,
+    "divergence": -0.09090909090909091,
+    "sentimentScore": 3.7
+  },
+  {
+    "meetingId": "01KQ77F2867FC54E13A8C495",
+    "title": "Aegis / Brightpath Commerce - Detect Module Deployment",
+    "callType": "external",
+    "customerName": "Brightpathcommerce",
+    "internalAvg": 0.13636363636363635,
+    "customerAvg": 0.22727272727272727,
+    "divergence": -0.09090909090909091,
+    "sentimentScore": 3.9
+  },
+  {
+    "meetingId": "01KQ38FE02AEE5AA5157F042",
+    "title": "Support Case #3296 - Pinnacle Insurance Comply v2 Report Formatting Issue",
+    "callType": "support",
+    "customerName": "Pinnacleins",
+    "internalAvg": 0.0,
+    "customerAvg": 0.14285714285714285,
+    "divergence": -0.14285714285714285,
+    "sentimentScore": 3.4
+  },
+  {
+    "meetingId": "01KQ4D01DCB15C69672AB5AF",
+    "title": "Aegis / Clearwater Medical - Comply v2 Deployment Kickoff",
+    "callType": "external",
+    "customerName": "Clearwatermed",
+    "internalAvg": 0.7058823529411765,
+    "customerAvg": 0.8518518518518519,
+    "divergence": -0.14596949891067534,
+    "sentimentScore": 4.8
+  },
+  {
+    "meetingId": "01KQ92EA85FE4C537400227D",
+    "title": "Support Case #8811 - Blackridge Investments Custom Compliance Template",
+    "callType": "support",
+    "customerName": "Blackridgeinvest",
+    "internalAvg": 0.6111111111111112,
+    "customerAvg": 0.8333333333333334,
+    "divergence": -0.2222222222222222,
+    "sentimentScore": 4.8
+  },
+  {
+    "meetingId": "01KQA502E222E2A60330237B",
+    "title": "Aegis / Pineridge Systems - Q1 Business Review",
+    "callType": "external",
+    "customerName": "Pineridge",
+    "internalAvg": 0.7368421052631579,
+    "customerAvg": 0.96,
+    "divergence": -0.2231578947368421,
+    "sentimentScore": 4.7
+  },
+  {
+    "meetingId": "01KQ3C837D7EF689408DCF95",
+    "title": "Support Case #2638 - Pineridge Systems CloudPrime S3 Backup Connector",
+    "callType": "support",
+    "customerName": "Pineridge",
+    "internalAvg": 0.0,
+    "customerAvg": 0.23529411764705882,
+    "divergence": -0.23529411764705882,
+    "sentimentScore": 3.9
+  }
+]

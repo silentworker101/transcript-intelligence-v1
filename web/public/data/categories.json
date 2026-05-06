@@ -1,0 +1,218 @@
+[
+  {
+    "id": "outage_reliability",
+    "label": "Outage & Reliability",
+    "description": "Active outages, post-incident reviews, root cause analysis, infrastructure reliability of the Detect / Comply / Identity products.",
+    "keywords": [
+      "outage",
+      "incident",
+      "war room",
+      "downtime",
+      "pipeline failure",
+      "root cause",
+      "post-incident",
+      "postmortem",
+      "remediation",
+      "reliability",
+      "scalability",
+      "reliability sprint",
+      "redundancy",
+      "kafka"
+    ]
+  },
+  {
+    "id": "compliance_audit",
+    "label": "Compliance & Audit",
+    "description": "SOC 2, ISO 27001, HIPAA, PCI DSS audit prep and reviews.",
+    "keywords": [
+      "soc 2",
+      "soc2",
+      "iso 27001",
+      "iso27001",
+      "hipaa",
+      "pci",
+      "audit",
+      "compliance review",
+      "compliance template"
+    ]
+  },
+  {
+    "id": "renewal_expansion",
+    "label": "Renewal & Expansion",
+    "description": "Renewal discussions, multi-year deals, module/seat expansion.",
+    "keywords": [
+      "renewal",
+      "multi-year",
+      "annual review",
+      "expansion",
+      "contract",
+      "qbr",
+      "business review"
+    ]
+  },
+  {
+    "id": "billing_pricing",
+    "label": "Billing & Pricing",
+    "description": "Invoice disputes, overage charges, seat counts, pricing.",
+    "keywords": [
+      "billing",
+      "invoice",
+      "overage",
+      "seat overage",
+      "pricing",
+      "license upgrade",
+      "billing adjustment"
+    ]
+  },
+  {
+    "id": "onboarding_adoption",
+    "label": "Onboarding & Adoption",
+    "description": "New customer kickoffs, deployment kickoffs, adoption tracking.",
+    "keywords": [
+      "onboarding",
+      "kickoff",
+      "deployment",
+      "adoption",
+      "ga deployment",
+      "launch readiness",
+      "early access",
+      "preview"
+    ]
+  },
+  {
+    "id": "product_bug",
+    "label": "Product Bug",
+    "description": "Customer-reported defects: false positives, alerts not firing, data gaps, integration timeouts.",
+    "keywords": [
+      "bug",
+      "false positive",
+      "alerts not firing",
+      "data gaps",
+      "timeout",
+      "delay",
+      "latency",
+      "discrepancy",
+      "failures",
+      "rotation bug",
+      "report formatting"
+    ]
+  },
+  {
+    "id": "feature_request",
+    "label": "Feature Request",
+    "description": "Customer-requested features, custom reports, custom templates.",
+    "keywords": [
+      "feature request",
+      "custom report",
+      "custom compliance template",
+      "granular restore",
+      "scim provisioning"
+    ]
+  },
+  {
+    "id": "roadmap_planning",
+    "label": "Roadmap & Planning",
+    "description": "Internal sprint planning, quarterly roadmap, design reviews, team retros.",
+    "keywords": [
+      "sprint planning",
+      "sprint retro",
+      "roadmap",
+      "quarterly planning",
+      "q2 planning",
+      "design review",
+      "launch checklist",
+      "retro"
+    ]
+  },
+  {
+    "id": "account_health",
+    "label": "Account Health & Escalation",
+    "description": "At-risk accounts, escalations, post-incident customer reviews.",
+    "keywords": [
+      "concerns",
+      "escalation",
+      "account recovery",
+      "account review",
+      "post-incident review",
+      "service reliability discussion",
+      "platform concerns"
+    ]
+  },
+  {
+    "id": "security_threat",
+    "label": "Security & Threat Detection",
+    "description": "Threat detection tuning, security monitoring, threat visibility.",
+    "keywords": [
+      "threat detection",
+      "threat visibility",
+      "security monitoring",
+      "detect tuning",
+      "threat tuning"
+    ]
+  },
+  {
+    "id": "integration_connectivity",
+    "label": "Integrations & Connectivity",
+    "description": "SAML/SCIM/LDAP/SSO/MFA configuration, third-party connectors, API integration issues.",
+    "keywords": [
+      "saml",
+      "scim",
+      "ldap",
+      "sso",
+      "mfa",
+      "siem connector",
+      "api integration",
+      "logvault",
+      "s3 backup connector",
+      "group policy sync"
+    ]
+  },
+  {
+    "id": "identity_access",
+    "label": "Identity & Access Management",
+    "description": "Identity module setup, identity team roadmap, identity deployment.",
+    "keywords": [
+      "identity module",
+      "identity team",
+      "identity roadmap",
+      "identity deployment",
+      "identity management"
+    ]
+  },
+  {
+    "id": "internal_ops",
+    "label": "Internal Operations",
+    "description": "All-hands, weekly engineering standup, win/loss, internal syncs that aren't planning or incident.",
+    "keywords": [
+      "all hands",
+      "engineering standup",
+      "win/loss",
+      "product sync"
+    ]
+  },
+  {
+    "id": "competitive",
+    "label": "Competitive Intelligence",
+    "description": "Competitive landscape, vendor comparisons, customer evaluations against alternatives.",
+    "keywords": [
+      "competitive",
+      "vendor comparison",
+      "competitor",
+      "competitive evaluation",
+      "competitive landscape",
+      "competitive response",
+      "competitive threat"
+    ]
+  },
+  {
+    "id": "product_feedback",
+    "label": "Product Feedback",
+    "description": "Customer feedback sessions and roadmap reviews on a specific product (Detect, Comply, Identity, Protect).",
+    "keywords": [
+      "product feedback",
+      "feedback session",
+      "roadmap review",
+      "backup strategy"
+    ]
+  }
+]

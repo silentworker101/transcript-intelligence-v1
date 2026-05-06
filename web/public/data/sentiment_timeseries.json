@@ -1,0 +1,236 @@
+[
+  {
+    "week": "2026-02-02",
+    "callType": "external",
+    "count": 2,
+    "meanScore": 4.800000000000001
+  },
+  {
+    "week": "2026-02-02",
+    "callType": "internal",
+    "count": 1,
+    "meanScore": 3.6
+  },
+  {
+    "week": "2026-02-02",
+    "callType": "support",
+    "count": 2,
+    "meanScore": 3.0999999999999996
+  },
+  {
+    "week": "2026-02-09",
+    "callType": "external",
+    "count": 2,
+    "meanScore": 4.0
+  },
+  {
+    "week": "2026-02-09",
+    "callType": "internal",
+    "count": 2,
+    "meanScore": 4.1
+  },
+  {
+    "week": "2026-02-09",
+    "callType": "support",
+    "count": 2,
+    "meanScore": 2.9
+  },
+  {
+    "week": "2026-02-16",
+    "callType": "external",
+    "count": 3,
+    "meanScore": 3.9333333333333336
+  },
+  {
+    "week": "2026-02-16",
+    "callType": "internal",
+    "count": 2,
+    "meanScore": 3.5
+  },
+  {
+    "week": "2026-02-16",
+    "callType": "support",
+    "count": 2,
+    "meanScore": 2.5999999999999996
+  },
+  {
+    "week": "2026-02-23",
+    "callType": "external",
+    "count": 3,
+    "meanScore": 4.3999999999999995
+  },
+  {
+    "week": "2026-02-23",
+    "callType": "internal",
+    "count": 3,
+    "meanScore": 3.766666666666667
+  },
+  {
+    "week": "2026-02-23",
+    "callType": "support",
+    "count": 2,
+    "meanScore": 2.95
+  },
+  {
+    "week": "2026-03-02",
+    "callType": "external",
+    "count": 4,
+    "meanScore": 4.175
+  },
+  {
+    "week": "2026-03-02",
+    "callType": "internal",
+    "count": 1,
+    "meanScore": 4.1
+  },
+  {
+    "week": "2026-03-02",
+    "callType": "support",
+    "count": 2,
+    "meanScore": 3.8
+  },
+  {
+    "week": "2026-03-09",
+    "callType": "external",
+    "count": 3,
+    "meanScore": 2.966666666666667
+  },
+  {
+    "week": "2026-03-09",
+    "callType": "internal",
+    "count": 4,
+    "meanScore": 1.9500000000000002
+  },
+  {
+    "week": "2026-03-09",
+    "callType": "support",
+    "count": 6,
+    "meanScore": 1.9000000000000001
+  },
+  {
+    "week": "2026-03-16",
+    "callType": "external",
+    "count": 3,
+    "meanScore": 2.433333333333333
+  },
+  {
+    "week": "2026-03-16",
+    "callType": "internal",
+    "count": 3,
+    "meanScore": 2.4999999999999996
+  },
+  {
+    "week": "2026-03-16",
+    "callType": "support",
+    "count": 3,
+    "meanScore": 2.733333333333333
+  },
+  {
+    "week": "2026-03-23",
+    "callType": "external",
+    "count": 3,
+    "meanScore": 2.6666666666666665
+  },
+  {
+    "week": "2026-03-23",
+    "callType": "internal",
+    "count": 2,
+    "meanScore": 3.5
+  },
+  {
+    "week": "2026-03-23",
+    "callType": "support",
+    "count": 2,
+    "meanScore": 2.8
+  },
+  {
+    "week": "2026-03-30",
+    "callType": "external",
+    "count": 3,
+    "meanScore": 4.7
+  },
+  {
+    "week": "2026-03-30",
+    "callType": "internal",
+    "count": 2,
+    "meanScore": 4.75
+  },
+  {
+    "week": "2026-03-30",
+    "callType": "support",
+    "count": 1,
+    "meanScore": 4.8
+  },
+  {
+    "week": "2026-04-06",
+    "callType": "external",
+    "count": 3,
+    "meanScore": 4.1
+  },
+  {
+    "week": "2026-04-06",
+    "callType": "internal",
+    "count": 2,
+    "meanScore": 3.2
+  },
+  {
+    "week": "2026-04-06",
+    "callType": "support",
+    "count": 3,
+    "meanScore": 2.733333333333333
+  },
+  {
+    "week": "2026-04-13",
+    "callType": "external",
+    "count": 4,
+    "meanScore": 3.8
+  },
+  {
+    "week": "2026-04-13",
+    "callType": "internal",
+    "count": 3,
+    "meanScore": 3.366666666666667
+  },
+  {
+    "week": "2026-04-13",
+    "callType": "support",
+    "count": 2,
+    "meanScore": 3.15
+  },
+  {
+    "week": "2026-04-20",
+    "callType": "external",
+    "count": 6,
+    "meanScore": 4.116666666666666
+  },
+  {
+    "week": "2026-04-20",
+    "callType": "internal",
+    "count": 4,
+    "meanScore": 3.8499999999999996
+  },
+  {
+    "week": "2026-04-20",
+    "callType": "support",
+    "count": 2,
+    "meanScore": 3.5999999999999996
+  },
+  {
+    "week": "2026-04-27",
+    "callType": "external",
+    "count": 1,
+    "meanScore": 4.3
+  },
+  {
+    "week": "2026-04-27",
+    "callType": "internal",
+    "count": 1,
+    "meanScore": 4.8
+  },
+  {
+    "week": "2026-04-27",
+    "callType": "support",
+    "count": 1,
+    "meanScore": 2.4
+  }
+]

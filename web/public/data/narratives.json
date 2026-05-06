@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Where the sentiment ceiling is",
+    "body": "Support calls average 2.83/5 (60% land below 2.5), while external averages 3.85. That is the gap leadership is hiring against -- improving the floor on support calls is higher leverage than lifting external further."
+  },
+  {
+    "title": "Calls that ended worse than they started",
+    "body": "The biggest within-call sentiment drop was 'URGENT: Cobalt Software - Aegis Detect Dashboard Down' (drift -0.11). Calls that *end* negative are the strongest churn-risk leading indicator -- start there for save plays."
+  },
+  {
+    "title": "Topics dragging sentiment",
+    "body": "Topic 'product_bug' has the lowest average sentiment (2.40/5 across 2 calls). If product or eng can move just this category, expect the largest upstream NPS / churn-risk lift."
+  },
+  {
+    "title": "Customers trending down",
+    "body": "8 accounts have a negative sentiment slope across their last calls. The steepest is Ridgelinelogistics (slope -0.50, last call 2.40/5). These should be the first calls AMs review this week."
+  },
+  {
+    "title": "Are we reading the room?",
+    "body": "Largest internal/customer sentiment gap on 'URGENT: Blackridge Investments - Complete Loss of Threat Visibility': internal felt +0.00 while the customer felt -1.00. When internal sentiment is meaningfully higher than the customer's, we are typically missing a churn signal in the moment."
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "topic": "product_bug",
+    "count": 2,
+    "meanScore": 2.4,
+    "negShare": 1.0,
+    "callTypes": {
+      "support": 2
+    }
+  },
+  {
+    "topic": "outage_reliability",
+    "count": 36,
+    "meanScore": 2.591666666666667,
+    "negShare": 0.6111111111111112,
+    "callTypes": {
+      "internal": 15,
+      "support": 12,
+      "external": 9
+    }
+  },
+  {
+    "topic": "account_health",
+    "count": 2,
+    "meanScore": 2.5999999999999996,
+    "negShare": 0.5,
+    "callTypes": {
+      "support": 1,
+      "external": 1
+    }
+  },
+  {
+    "topic": "competitive",
+    "count": 2,
+    "meanScore": 3.0,
+    "negShare": 0.0,
+    "callTypes": {
+      "external": 1,
+      "internal": 1
+    }
+  },
+  {
+    "topic": "product_feedback",
+    "count": 1,
+    "meanScore": 3.2,
+    "negShare": 0.0,
+    "callTypes": {
+      "external": 1
+    }
+  },
+  {
+    "topic": "integration_connectivity",
+    "count": 11,
+    "meanScore": 3.336363636363636,
+    "negShare": 0.36363636363636365,
+    "callTypes": {
+      "support": 6,
+      "internal": 3,
+      "external": 2
+    }
+  },
+  {
+    "topic": "feature_request",
+    "count": 1,
+    "meanScore": 3.4,
+    "negShare": 0.0,
+    "callTypes": {
+      "support": 1
+    }
+  },
+  {
+    "topic": "billing_pricing",
+    "count": 5,
+    "meanScore": 3.5199999999999996,
+    "negShare": 0.2,
+    "callTypes": {
+      "support": 4,
+      "external": 1
+    }
+  },
+  {
+    "topic": "security_threat",
+    "count": 1,
+    "meanScore": 3.9,
+    "negShare": 0.0,
+    "callTypes": {
+      "external": 1
+    }
+  },
+  {
+    "topic": "roadmap_planning",
+    "count": 4,
+    "meanScore": 3.925,
+    "negShare": 0.0,
+    "callTypes": {
+      "internal": 3,
+      "external": 1
+    }
+  },
+  {
+    "topic": "renewal_expansion",
+    "count": 9,
+    "meanScore": 4.111111111111111,
+    "negShare": 0.1111111111111111,
+    "callTypes": {
+      "external": 9
+    }
+  },
+  {
+    "topic": "compliance_audit",
+    "count": 20,
+    "meanScore": 4.37,
+    "negShare": 0.0,
+    "callTypes": {
+      "external": 11,
+      "internal": 5,
+      "support": 4
+    }
+  },
+  {
+    "topic": "onboarding_adoption",
+    "count": 6,
+    "meanScore": 4.566666666666667,
+    "negShare": 0.0,
+    "callTypes": {
+      "external": 3,
+      "internal": 3
+    }
+  }
+]

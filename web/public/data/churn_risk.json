@@ -1,0 +1,695 @@
+[
+  {
+    "customerName": "Clearwatermed",
+    "customerDomain": "clearwatermed.com",
+    "callCount": 2,
+    "meanScore": 3.5999999999999996,
+    "lastScore": 2.4,
+    "trendSlope": -2.399999999999999,
+    "churnSignals": 1,
+    "concernSignals": 1,
+    "negShare": 0.5,
+    "riskScore": 85.9,
+    "tier": "critical",
+    "drivers": [
+      "1 churn-signal moments tagged in transcripts",
+      "sentiment trend slope -2.40 across 2 calls",
+      "last call ended at 2.4/5",
+      "1 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ4D01DCB15C69672AB5AF",
+      "01KQ56AA6B60801ABC01AB1C"
+    ]
+  },
+  {
+    "customerName": "Stratoscloud",
+    "customerDomain": "stratoscloud.io",
+    "callCount": 2,
+    "meanScore": 3.55,
+    "lastScore": 2.4,
+    "trendSlope": -2.3,
+    "churnSignals": 1,
+    "concernSignals": 3,
+    "negShare": 0.5,
+    "riskScore": 83.4,
+    "tier": "critical",
+    "drivers": [
+      "1 churn-signal moments tagged in transcripts",
+      "sentiment trend slope -2.30 across 2 calls",
+      "last call ended at 2.4/5",
+      "3 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ2B4878EC7B3EE5547007",
+      "01KQ56D878454E5783DC6D94"
+    ]
+  },
+  {
+    "customerName": "Summittrust",
+    "customerDomain": "summittrust.com",
+    "callCount": 3,
+    "meanScore": 2.8666666666666667,
+    "lastScore": 2.4,
+    "trendSlope": -0.6999999999999998,
+    "churnSignals": 3,
+    "concernSignals": 2,
+    "negShare": 0.6666666666666666,
+    "riskScore": 61.9,
+    "tier": "critical",
+    "drivers": [
+      "3 churn-signal moments tagged in transcripts",
+      "sentiment trend slope -0.70 across 3 calls",
+      "last call ended at 2.4/5",
+      "67% of calls land in negative buckets",
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ0C1280EDA4E70AAD7C35",
+      "01KQ5A966832A146DA4B7D41",
+      "01KQBBF753B44DE677670E6D"
+    ]
+  },
+  {
+    "customerName": "Ridgelinelogistics",
+    "customerDomain": "ridgelinelogistics.com",
+    "callCount": 3,
+    "meanScore": 2.6333333333333333,
+    "lastScore": 2.4,
+    "trendSlope": -0.5000000000000003,
+    "churnSignals": 3,
+    "concernSignals": 3,
+    "negShare": 0.6666666666666666,
+    "riskScore": 56.9,
+    "tier": "elevated",
+    "drivers": [
+      "3 churn-signal moments tagged in transcripts",
+      "sentiment trend slope -0.50 across 3 calls",
+      "last call ended at 2.4/5",
+      "67% of calls land in negative buckets",
+      "3 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQCA6EA8B603EBB6C9FE34",
+      "01KQ94C2B8B9B4668F3D3491",
+      "01KQ325BDEDEE927D2970775"
+    ]
+  },
+  {
+    "customerName": "Northstarpharma",
+    "customerDomain": "northstarpharma.com",
+    "callCount": 2,
+    "meanScore": 2.1,
+    "lastScore": 2.1,
+    "trendSlope": -5.620772402844478e-16,
+    "churnSignals": 3,
+    "concernSignals": 3,
+    "negShare": 1.0,
+    "riskScore": 50.6,
+    "tier": "elevated",
+    "drivers": [
+      "3 churn-signal moments tagged in transcripts",
+      "last call ended at 2.1/5",
+      "100% of calls land in negative buckets",
+      "3 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ351E141926AB7CAB668D",
+      "01KQ88B8EAEAA819C26CCBE7"
+    ]
+  },
+  {
+    "customerName": "Crestlinewealth",
+    "customerDomain": "crestlinewealth.com",
+    "callCount": 3,
+    "meanScore": 3.6666666666666665,
+    "lastScore": 2.4,
+    "trendSlope": -0.6999999999999995,
+    "churnSignals": 2,
+    "concernSignals": 5,
+    "negShare": 0.3333333333333333,
+    "riskScore": 48.9,
+    "tier": "elevated",
+    "drivers": [
+      "2 churn-signal moments tagged in transcripts",
+      "sentiment trend slope -0.70 across 3 calls",
+      "last call ended at 2.4/5",
+      "5 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQAEA50436D047BC39CFC7",
+      "01KQ5AFAE8264DDC0ED2AE7F",
+      "01KQC166F678CBA584AAFF8B"
+    ]
+  },
+  {
+    "customerName": "Brightpathcommerce",
+    "customerDomain": "brightpathcommerce.com",
+    "callCount": 4,
+    "meanScore": 3.2499999999999996,
+    "lastScore": 2.6,
+    "trendSlope": -0.3000000000000004,
+    "churnSignals": 3,
+    "concernSignals": 4,
+    "negShare": 0.5,
+    "riskScore": 48.6,
+    "tier": "elevated",
+    "drivers": [
+      "3 churn-signal moments tagged in transcripts",
+      "sentiment trend slope -0.30 across 4 calls",
+      "4 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ77F2867FC54E13A8C495",
+      "01KQ1A6B7E81B06F4A13B60D",
+      "01KQ773D68723289E4A98889",
+      "01KQ45F6F7349D0A620571F1"
+    ]
+  },
+  {
+    "customerName": "Novaretail",
+    "customerDomain": "novaretail.com",
+    "callCount": 2,
+    "meanScore": 2.45,
+    "lastScore": 2.6,
+    "trendSlope": 0.30000000000000004,
+    "churnSignals": 3,
+    "concernSignals": 1,
+    "negShare": 1.0,
+    "riskScore": 48.6,
+    "tier": "elevated",
+    "drivers": [
+      "3 churn-signal moments tagged in transcripts",
+      "100% of calls land in negative buckets",
+      "1 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQADC32D89E2B76B698E84",
+      "01KQ7FA71CF70FAFEE4B6251"
+    ]
+  },
+  {
+    "customerName": "Ironcladfinancial",
+    "customerDomain": "ironcladfinancial.com",
+    "callCount": 1,
+    "meanScore": 2.8,
+    "lastScore": 2.8,
+    "trendSlope": 0.0,
+    "churnSignals": 2,
+    "concernSignals": 1,
+    "negShare": 1.0,
+    "riskScore": 39.8,
+    "tier": "elevated",
+    "drivers": [
+      "2 churn-signal moments tagged in transcripts",
+      "100% of calls land in negative buckets",
+      "1 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQC1267BEB344076DD7656"
+    ]
+  },
+  {
+    "customerName": "Steelpointmfg",
+    "customerDomain": "steelpointmfg.com",
+    "callCount": 2,
+    "meanScore": 2.5999999999999996,
+    "lastScore": 2.8,
+    "trendSlope": 0.39999999999999947,
+    "churnSignals": 2,
+    "concernSignals": 2,
+    "negShare": 1.0,
+    "riskScore": 39.8,
+    "tier": "elevated",
+    "drivers": [
+      "2 churn-signal moments tagged in transcripts",
+      "100% of calls land in negative buckets",
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ6A5CEAAFFBE3B0099E75",
+      "01KQ45C76AF3AEA6B3EA6697"
+    ]
+  },
+  {
+    "customerName": "Meridiancapital",
+    "customerDomain": "meridiancapital.com",
+    "callCount": 3,
+    "meanScore": 3.1666666666666665,
+    "lastScore": 3.4,
+    "trendSlope": -0.14999999999999986,
+    "churnSignals": 3,
+    "concernSignals": 3,
+    "negShare": 0.3333333333333333,
+    "riskScore": 39.1,
+    "tier": "elevated",
+    "drivers": [
+      "3 churn-signal moments tagged in transcripts",
+      "3 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ5F364545B542671FF9CE",
+      "01KQ2217B066855A3B7814CB",
+      "01KQ25D8AED944B5D2A9FF60"
+    ]
+  },
+  {
+    "customerName": "Cobaltsoftware",
+    "customerDomain": "cobaltsoftware.com",
+    "callCount": 2,
+    "meanScore": 2.6,
+    "lastScore": 3.4,
+    "trendSlope": 1.5999999999999996,
+    "churnSignals": 3,
+    "concernSignals": 1,
+    "negShare": 0.5,
+    "riskScore": 37.9,
+    "tier": "elevated",
+    "drivers": [
+      "3 churn-signal moments tagged in transcripts",
+      "1 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQEDB92E33CF9945A7F71B",
+      "01KQ0F8AFF3DA34FD4580008"
+    ]
+  },
+  {
+    "customerName": "Vantahealth",
+    "customerDomain": "vantahealth.com",
+    "callCount": 3,
+    "meanScore": 3.1666666666666665,
+    "lastScore": 4.7,
+    "trendSlope": 1.1499999999999995,
+    "churnSignals": 3,
+    "concernSignals": 3,
+    "negShare": 0.6666666666666666,
+    "riskScore": 35.2,
+    "tier": "elevated",
+    "drivers": [
+      "3 churn-signal moments tagged in transcripts",
+      "67% of calls land in negative buckets",
+      "3 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQDD5172176D02DB51360A",
+      "01KQBB7C4D4789DB2F3DA9C2",
+      "01KQA1AFDC1306A000B0C7D9"
+    ]
+  },
+  {
+    "customerName": "Helixdata",
+    "customerDomain": "helixdata.io",
+    "callCount": 1,
+    "meanScore": 2.3,
+    "lastScore": 2.3,
+    "trendSlope": 0.0,
+    "churnSignals": 1,
+    "concernSignals": 1,
+    "negShare": 1.0,
+    "riskScore": 33.8,
+    "tier": "watch",
+    "drivers": [
+      "1 churn-signal moments tagged in transcripts",
+      "last call ended at 2.3/5",
+      "100% of calls land in negative buckets",
+      "1 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ8C5A044F54EE1774D53C"
+    ]
+  },
+  {
+    "customerName": "Quantumedge",
+    "customerDomain": "quantumedge.com",
+    "callCount": 1,
+    "meanScore": 2.4,
+    "lastScore": 2.4,
+    "trendSlope": 0.0,
+    "churnSignals": 1,
+    "concernSignals": 1,
+    "negShare": 1.0,
+    "riskScore": 33.4,
+    "tier": "watch",
+    "drivers": [
+      "1 churn-signal moments tagged in transcripts",
+      "last call ended at 2.4/5",
+      "100% of calls land in negative buckets",
+      "1 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ1DCC80852AE384C898C9"
+    ]
+  },
+  {
+    "customerName": "Coastalliving",
+    "customerDomain": "coastalliving.com",
+    "callCount": 4,
+    "meanScore": 3.5250000000000004,
+    "lastScore": 4.8,
+    "trendSlope": -0.030000000000000193,
+    "churnSignals": 3,
+    "concernSignals": 3,
+    "negShare": 0.5,
+    "riskScore": 33.1,
+    "tier": "watch",
+    "drivers": [
+      "3 churn-signal moments tagged in transcripts",
+      "3 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ9BB82FD97C9607D57E90",
+      "01KQ9772B2348F500FB09D1E",
+      "01KQ5EC1665DCFD7A6B62A59",
+      "01KQ560FF1570C5E7F71D752"
+    ]
+  },
+  {
+    "customerName": "Frostbyte",
+    "customerDomain": "frostbyte.ai",
+    "callCount": 2,
+    "meanScore": 4.25,
+    "lastScore": 3.7,
+    "trendSlope": -1.1000000000000003,
+    "churnSignals": 0,
+    "concernSignals": 1,
+    "negShare": 0.0,
+    "riskScore": 32.7,
+    "tier": "watch",
+    "drivers": [
+      "sentiment trend slope -1.10 across 2 calls",
+      "1 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQC3A2EBC501837E973B16",
+      "01KQ65D43540846FA994B6C4"
+    ]
+  },
+  {
+    "customerName": "Ironworkscorp",
+    "customerDomain": "ironworkscorp.com",
+    "callCount": 1,
+    "meanScore": 2.6,
+    "lastScore": 2.6,
+    "trendSlope": 0.0,
+    "churnSignals": 1,
+    "concernSignals": 0,
+    "negShare": 1.0,
+    "riskScore": 32.6,
+    "tier": "watch",
+    "drivers": [
+      "1 churn-signal moments tagged in transcripts",
+      "100% of calls land in negative buckets"
+    ],
+    "meetingIds": [
+      "01KQ6CAA850EAFDC48B52846"
+    ]
+  },
+  {
+    "customerName": "Silverlinebrands",
+    "customerDomain": "silverlinebrands.com",
+    "callCount": 4,
+    "meanScore": 3.375,
+    "lastScore": 3.9,
+    "trendSlope": 0.21000000000000024,
+    "churnSignals": 2,
+    "concernSignals": 4,
+    "negShare": 0.5,
+    "riskScore": 27.9,
+    "tier": "watch",
+    "drivers": [
+      "2 churn-signal moments tagged in transcripts",
+      "4 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQEDE682B4A8D67C657CF1",
+      "01KQ45C0AD36B351A3571940",
+      "01KQA7DFCE1285F52192B34B",
+      "01KQB632F1ADC378C42F2C03"
+    ]
+  },
+  {
+    "customerName": "Trailheadmkt",
+    "customerDomain": "trailheadmkt.com",
+    "callCount": 2,
+    "meanScore": 2.95,
+    "lastScore": 4.5,
+    "trendSlope": 3.0999999999999988,
+    "churnSignals": 2,
+    "concernSignals": 2,
+    "negShare": 0.5,
+    "riskScore": 25.5,
+    "tier": "watch",
+    "drivers": [
+      "2 churn-signal moments tagged in transcripts",
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ7BF0D56037FF89DC89B6",
+      "01KQ3D8C1EF16C042F31FAFD"
+    ]
+  },
+  {
+    "customerName": "Pineridge",
+    "customerDomain": "pineridge.io",
+    "callCount": 2,
+    "meanScore": 4.3,
+    "lastScore": 3.9,
+    "trendSlope": -0.8000000000000004,
+    "churnSignals": 0,
+    "concernSignals": 0,
+    "negShare": 0.0,
+    "riskScore": 24.4,
+    "tier": "watch",
+    "drivers": [
+      "sentiment trend slope -0.80 across 2 calls"
+    ],
+    "meetingIds": [
+      "01KQA502E222E2A60330237B",
+      "01KQ3C837D7EF689408DCF95"
+    ]
+  },
+  {
+    "customerName": "Forgeindustries",
+    "customerDomain": "forgeindustries.com",
+    "callCount": 3,
+    "meanScore": 4.1,
+    "lastScore": 4.1,
+    "trendSlope": 0.34999999999999976,
+    "churnSignals": 2,
+    "concernSignals": 2,
+    "negShare": 0.0,
+    "riskScore": 19.6,
+    "tier": "watch",
+    "drivers": [
+      "2 churn-signal moments tagged in transcripts",
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ5D47170D4828E89EDE37",
+      "01KQ56786DD1E8A1BF174FDD",
+      "01KQB95605C6F873C6036285"
+    ]
+  },
+  {
+    "customerName": "Pinnacleins",
+    "customerDomain": "pinnacleins.com",
+    "callCount": 2,
+    "meanScore": 3.5,
+    "lastScore": 3.6,
+    "trendSlope": 0.19999999999999946,
+    "churnSignals": 1,
+    "concernSignals": 2,
+    "negShare": 0.0,
+    "riskScore": 13.6,
+    "tier": "healthy",
+    "drivers": [
+      "1 churn-signal moments tagged in transcripts",
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ38FE02AEE5AA5157F042",
+      "01KQ8D9A06510DD623EFB1A6"
+    ]
+  },
+  {
+    "customerName": "Blackridgeinvest",
+    "customerDomain": "blackridgeinvest.com",
+    "callCount": 4,
+    "meanScore": 3.95,
+    "lastScore": 4.8,
+    "trendSlope": 0.33999999999999975,
+    "churnSignals": 1,
+    "concernSignals": 2,
+    "negShare": 0.25,
+    "riskScore": 12.6,
+    "tier": "healthy",
+    "drivers": [
+      "1 churn-signal moments tagged in transcripts",
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQFFC0F889AE8CFEE7A00D",
+      "01KQ2D93184912F0147315E7",
+      "01KQ3BD8DEEBC7FECD107F0F",
+      "01KQ92EA85FE4C537400227D"
+    ]
+  },
+  {
+    "customerName": "Axiomlabs",
+    "customerDomain": "axiomlabs.dev",
+    "callCount": 1,
+    "meanScore": 4.2,
+    "lastScore": 4.2,
+    "trendSlope": 0.0,
+    "churnSignals": 1,
+    "concernSignals": 0,
+    "negShare": 0.0,
+    "riskScore": 11.2,
+    "tier": "healthy",
+    "drivers": [
+      "1 churn-signal moments tagged in transcripts"
+    ],
+    "meetingIds": [
+      "01KQ410FB7E434BA3F99EE7D"
+    ]
+  },
+  {
+    "customerName": "Redwoodclinical",
+    "customerDomain": "redwoodclinical.com",
+    "callCount": 2,
+    "meanScore": 4.0,
+    "lastScore": 4.8,
+    "trendSlope": 1.5999999999999985,
+    "churnSignals": 1,
+    "concernSignals": 2,
+    "negShare": 0.0,
+    "riskScore": 8.8,
+    "tier": "healthy",
+    "drivers": [
+      "1 churn-signal moments tagged in transcripts",
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ51DC4345D9DAE005678C",
+      "01KQ0DFE299AC7A74E8022CA"
+    ]
+  },
+  {
+    "customerName": "Harborviewbank",
+    "customerDomain": "harborviewbank.com",
+    "callCount": 1,
+    "meanScore": 3.9,
+    "lastScore": 3.9,
+    "trendSlope": 0.0,
+    "churnSignals": 0,
+    "concernSignals": 2,
+    "negShare": 0.0,
+    "riskScore": 4.4,
+    "tier": "healthy",
+    "drivers": [
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ41FB5CCFD9EA583FB020"
+    ]
+  },
+  {
+    "customerName": "Bridgeporthealth",
+    "customerDomain": "bridgeporthealth.com",
+    "callCount": 2,
+    "meanScore": 4.1,
+    "lastScore": 4.1,
+    "trendSlope": -1.179880304343852e-16,
+    "churnSignals": 0,
+    "concernSignals": 2,
+    "negShare": 0.0,
+    "riskScore": 3.6,
+    "tier": "healthy",
+    "drivers": [
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ85D10E82A26A8F754FB8",
+      "01KQ4D71CDFB1045A2458216"
+    ]
+  },
+  {
+    "customerName": "Atlasprecision",
+    "customerDomain": "atlasprecision.com",
+    "callCount": 2,
+    "meanScore": 4.0,
+    "lastScore": 4.3,
+    "trendSlope": 0.599999999999999,
+    "churnSignals": 0,
+    "concernSignals": 1,
+    "negShare": 0.0,
+    "riskScore": 2.8,
+    "tier": "healthy",
+    "drivers": [
+      "1 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ1DC6CA536DE1B31ED8F5",
+      "01KQD199788883B6F18C81E8"
+    ]
+  },
+  {
+    "customerName": "Keystonehealth",
+    "customerDomain": "keystonehealth.com",
+    "callCount": 1,
+    "meanScore": 4.4,
+    "lastScore": 4.4,
+    "trendSlope": 0.0,
+    "churnSignals": 0,
+    "concernSignals": 0,
+    "negShare": 0.0,
+    "riskScore": 2.4,
+    "tier": "healthy",
+    "drivers": [
+      "baseline risk: insufficient negative signals"
+    ],
+    "meetingIds": [
+      "01KQD4D9DEBA2D55AC2AA9F5"
+    ]
+  },
+  {
+    "customerName": "Maplewoodgoods",
+    "customerDomain": "maplewoodgoods.com",
+    "callCount": 1,
+    "meanScore": 4.8,
+    "lastScore": 4.8,
+    "trendSlope": 0.0,
+    "churnSignals": 0,
+    "concernSignals": 2,
+    "negShare": 0.0,
+    "riskScore": 0.8,
+    "tier": "healthy",
+    "drivers": [
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQAFB8DBF6E1E2FDEF0B75"
+    ]
+  },
+  {
+    "customerName": "Nimbusplatform",
+    "customerDomain": "nimbusplatform.com",
+    "callCount": 2,
+    "meanScore": 4.15,
+    "lastScore": 4.8,
+    "trendSlope": 1.299999999999999,
+    "churnSignals": 0,
+    "concernSignals": 2,
+    "negShare": 0.0,
+    "riskScore": 0.8,
+    "tier": "healthy",
+    "drivers": [
+      "2 explicit concern moments"
+    ],
+    "meetingIds": [
+      "01KQ9A6BE09D73A9BB5798C7",
+      "01KQ54917E3931712516916D"
+    ]
+  }
+]

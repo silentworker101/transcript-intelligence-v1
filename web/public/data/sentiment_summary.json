@@ -1,0 +1,52 @@
+{
+  "totalMeetings": 100,
+  "byCallType": {
+    "external": {
+      "count": 40,
+      "meanScore": 3.8525,
+      "medianScore": 4.1,
+      "stdScore": 0.9167913668094886,
+      "negShare": 0.125,
+      "posShare": 0.675,
+      "buckets": {
+        "very-positive": 14,
+        "mixed-positive": 13,
+        "mixed-negative": 10,
+        "positive": 3
+      }
+    },
+    "internal": {
+      "count": 30,
+      "meanScore": 3.4233333333333333,
+      "medianScore": 3.55,
+      "stdScore": 0.9629993853019606,
+      "negShare": 0.26666666666666666,
+      "posShare": 0.5666666666666667,
+      "buckets": {
+        "mixed-positive": 11,
+        "mixed-negative": 7,
+        "very-positive": 5,
+        "positive": 4,
+        "negative": 3
+      }
+    },
+    "support": {
+      "count": 30,
+      "meanScore": 2.8266666666666675,
+      "medianScore": 2.4,
+      "stdScore": 0.8815868659972487,
+      "negShare": 0.6,
+      "posShare": 0.26666666666666666,
+      "buckets": {
+        "mixed-negative": 16,
+        "mixed-positive": 9,
+        "very-negative": 2,
+        "very-positive": 2,
+        "negative": 1
+      }
+    }
+  },
+  "totalSentences": 4313,
+  "averageScore": 3.415999999999999,
+  "externalCustomers": 32
+}

@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-05-06T07:35:04.290422+00:00",
+  "llmEnabled": false,
+  "totals": {
+    "meetings": 100,
+    "sentences": 4313,
+    "actionItems": 397,
+    "keyMoments": 402,
+    "customers": 32
+  },
+  "callType": {
+    "external": 40,
+    "internal": 30,
+    "support": 30
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "customersAtRisk": 13,
+  "criticalCustomers": [
+    "Clearwatermed",
+    "Stratoscloud",
+    "Summittrust"
+  ],
+  "totalActionItems": 397,
+  "actionItemsClosed": 3,
+  "actionItemsPartial": 56,
+  "actionItemsOpen": 338,
+  "supportSpikesTotal": 2,
+  "supportSpikesCovered": 1,
+  "supportSpikesUncovered": 1
+}
